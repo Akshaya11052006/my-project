@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart AI Assistant</title>
+
+<link rel="stylesheet" href="ai.css">
+
+</head>
+
+<body>
+
+<!-- AI RECOMMENDATION FORM -->
+<div class="ai-form">
+
+<h2>AI Skincare Recommendation</h2>
+
+<label>Skin Type</label>
+<select id="skinType">
+<option value="oily">Oily</option>
+<option value="dry">Dry</option>
+<option value="combination">Combination</option>
+<option value="sensitive">Sensitive</option>
+</select>
+
+<label>Budget</label>
+<input type="number" id="budget" placeholder="Enter amount">
+
+<label>Skin Problem</label>
+<input type="text" id="problem" placeholder="Acne / Dark spots / Dryness">
+
+<button onclick="getAIRecommendation()">Get AI Recommendation</button>
+
+</div>
+
+<!-- 🤖 RESULT BOX -->
+<div id="resultBox">
+AI response will appear here...
+</div>
+
+<!-- 📸 FACE SCANNER -->
+<div class="ai-form" style="margin-top:20px;">
+
+<h3>Live Face Scanner 📸</h3>
+
+<video id="camera" width="250" height="200" autoplay></video>
+<br><br>
+
+<button onclick="startCamera()">Open Camera</button>
+<button onclick="capture()">Scan Face</button>
+
+<canvas id="canvas" width="250" height="200" style="display:none;"></canvas>
+
+</div>
+
+<script src="ai.js"></script>
+
+</body>
+</html>
